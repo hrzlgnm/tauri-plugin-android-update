@@ -5,6 +5,22 @@ All notable changes to `tauri-plugin-android-update` will be documented in this 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 This changelog is auto-generated from commits that modify this crate.
 
+## [0.4.1](https://github.com/hrzlgnm/tauri-plugin-android-update/compare/tauri-plugin-android-update-v0.4.0...tauri-plugin-android-update-v0.4.1) (2026-12-05)
+
+
+### Dependencies
+
+* update dependency rollup to v4.69.1 ([#143](https://github.com/hrzlgnm/tauri-plugin-android-update/issues/143)) ([980d2ee](https://github.com/hrzlgnm/tauri-plugin-android-update/commit/980d2ee07cda2441b85791076779579fc9e22183))
+* update dependency rollup to v4.69.2 ([#145](https://github.com/hrzlgnm/tauri-plugin-android-update/issues/145)) ([d2fe35d](https://github.com/hrzlgnm/tauri-plugin-android-update/commit/d2fe35d6c46f1d0a68a92469dccc5a2bf0601daa))
+* update dependency sccache to v0.21.0 ([#147](https://github.com/hrzlgnm/tauri-plugin-android-update/issues/147)) ([fe34cc5](https://github.com/hrzlgnm/tauri-plugin-android-update/commit/fe34cc5133fe1b73b7bfe545c31bc00a1d2f0ee9))
+* update ghcr.io/hrzlgnm/tauri-plugin-android-update-ubuntu-builder:v1 docker digest to d0eb730 ([#142](https://github.com/hrzlgnm/tauri-plugin-android-update/issues/142)) ([83ab105](https://github.com/hrzlgnm/tauri-plugin-android-update/commit/83ab105ecb982bce58ec29a580ab325a74afc5af))
+* update hrzlgnm/actions action to v2.16.0 ([#146](https://github.com/hrzlgnm/tauri-plugin-android-update/issues/146)) ([6e6b8b9](https://github.com/hrzlgnm/tauri-plugin-android-update/commit/6e6b8b984bb8707a15452a81c9411fc4f2dac288))
+
+
+### Miscellaneous Chores
+
+* deny unused_dependencies cargo lint ([#141](https://github.com/hrzlgnm/tauri-plugin-android-update/issues/141)) ([d110afd](https://github.com/hrzlgnm/tauri-plugin-android-update/commit/d110afdaf1782f31fb73e0b6ae41e84625aae836))
+
 ## [0.4.0](https://github.com/hrzlgnm/tauri-plugin-android-update/compare/tauri-plugin-android-update-v0.3.7...tauri-plugin-android-update-v0.4.0) (2026-12-03)
 
 
