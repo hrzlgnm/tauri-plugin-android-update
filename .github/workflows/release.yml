@@ -53,7 +53,7 @@ jobs:
       contents: read
       id-token: write # needed for crates.io trusted publishing (OIDC)
     runs-on: ubuntu-latest
-    container: ghcr.io/hrzlgnm/tauri-plugin-android-update-ubuntu-builder:v1@sha256:d0eb7303af68601c9c4547ce31bd5513d9a46c585a399698a8431a996db434c9
+    container: ghcr.io/hrzlgnm/tauri-builder-ubuntu:v1@sha256:cf3cc40a910e44ac0eb6217098a972525fb8b5b197992d19ae2f857d1d8e3af0
     name: 📦 Publish to crates.io
     steps:
       - name: 🔧 Configure Git safe directory

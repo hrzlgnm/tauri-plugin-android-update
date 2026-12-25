@@ -38,22 +38,22 @@ self-install on Google Play–distributed apps.
 dependency stack, whose Linux build scripts (`webkit2gtk-sys`,
 `javascriptcore-rs-sys`, `soup3-sys` via the default `wry` feature)
 require `libwebkit2gtk-4.1-dev` on any Linux host — even though the
-plugin only executes on Android. `libappindicator3-dev`,
-`librsvg2-dev`, and `patchelf` are deliberately absent:
-`libappindicator-sys` and `librsvg-sys` are not in the built dependency
-graph (`cargo tree -i <sys-crate>` proves it) and `patchelf` is only
-invoked by tauri-bundler, which plugin CI never runs. Trimming `tauri`
-default features would drop `webkit2gtk` but not the non-optional
-`gtk`/`muda` dependencies, so it swaps one system dependency for
-another without removing the requirement — keep default features. Do
-not re-add the dropped packages without proving a `-sys` crate
-re-entered the graph.
+plugin only executes on Android. The shared image also carries
+`libayatana-appindicator3-dev` and `librsvg2-dev` for other Tauri
+projects; this crate's dependency graph does not need them
+(`libappindicator-sys` and `librsvg-sys` are not in it, proven by
+`cargo tree -i <sys-crate>`), and `patchelf` is only invoked by
+tauri-bundler, which plugin CI never runs, so it is not needed.
+Trimming `tauri` default features would drop `webkit2gtk` but not the
+non-optional `gtk`/`muda` dependencies, so it swaps one system
+dependency for another without removing the requirement — keep
+default features. Do not add an `apt-get` step to a workflow.
 
-Those jobs run in the
-`ghcr.io/hrzlgnm/tauri-plugin-android-update-ubuntu-builder` image
-(`.github/docker/`, pinned by digest), which has the packages
-preinstalled; add a system package to its `Dockerfile`, not as an
-`apt-get` step in a workflow.
+Those jobs run in the shared
+`ghcr.io/hrzlgnm/tauri-builder-ubuntu` image from `hrzlgnm/actions`
+(pinned by digest), which has the packages preinstalled; add a system
+package to its `.github/docker/tauri-builder-ubuntu/Dockerfile` in
+`hrzlgnm/actions`, not here.
 
 ## Releases
 
